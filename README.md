@@ -26,6 +26,12 @@ Start a new chat and ask:
 
 If it responds directly without flattery, hedging, or trailing follow-up menus, it works.
 
+## Notable Side Effect: Dyslexia-Friendly Output
+
+By stripping away walls of text, introductory filler, and hedging—while treating typos and speech-to-text errors as harmless technical noise—this profile significantly lowers reading and writing friction. In practice, it can noticeably reduce reading fatigue and cognitive overload associated with dyslexia.
+
+*(Note: This is an observed usability side effect, not a medical claim or clinical tool.)*
+
 ## License
 
 [MIT](./LICENSE) © 2026 Velika sestra j.d.o.o.
