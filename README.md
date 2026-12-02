@@ -1,6 +1,7 @@
 # Gemini Dry
 
-*Gemini, do not repeat yourself.*
+*Gemini, do not repeat yourself.*<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*nemoj ponavljaš, čujem.*
 
 **Providing intelligence**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**to statistical transformers.**
