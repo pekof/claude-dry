@@ -1,10 +1,10 @@
 # Gemini Dry
-## Gemini, do not repeat yourself
-### Providing inteligence
-#### to statistical transformenrs
+
+*Gemini, do not repeat yourself.*
+
+**Providing intelligence to statistical transformers.**
 
 Minimal, zero-noise system instructions for Google Gemini. Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
-
 ## Default Profile: Obsidian Sharp (`v1.0`)
 
 - [`profiles/obsidian-sharp-en.md`](./profiles/obsidian-sharp-en.md) — English
