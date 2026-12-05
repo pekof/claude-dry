@@ -1,13 +1,13 @@
-# Gemini Dry
+# Claude Dry
 
-*Gemini, do not repeat yourself.*<br>
+*Claude, do not repeat yourself.*<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*nemoj ponavljaš, čujem.*
 
 **Providing intelligence**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**to statistical transformers.**
 
 
-Minimal, zero-noise system instructions for Google Gemini. Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
+Minimal, zero-noise system instructions for Anthropic Claude. Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
 ## Default Profile: Obsidian Sharp (`v1.0`)
 
 - [`profiles/obsidian-sharp-en.md`](./profiles/obsidian-sharp-en.md) — English
@@ -15,15 +15,18 @@ Minimal, zero-noise system instructions for Google Gemini. Strips away sycophanc
 
 ## Setup (3 steps)
 
-### Option A: Dedicated Gem (recommended)
-1. Open Gemini → **Gem manager** → **New Gem**.
-2. Name it **Obsidian Sharp** and paste the contents of `obsidian-sharp-en.md` or `obsidian-sharp-hr.md` into **Instructions**.
-3. Save and start chatting.
+### Option A: Dedicated Project (recommended)
+1. Open Claude → **Projects** → **New project**.
+2. Name it **Obsidian Sharp** and paste the contents of `obsidian-sharp-en.md` or `obsidian-sharp-hr.md` into **Project instructions**.
+3. Save and start chatting inside the project.
 
 ### Option B: Global (all chats)
-1. Open Gemini → **Profile icon** → **Instructions for Gemini** (*Saved info*).
-2. Click **Add** and paste the profile contents.
+1. Open Claude → **Settings** → **Profile** → **Personal preferences**.
+2. Paste the profile contents.
 3. Save and open a new chat.
+
+### Option C: Claude Code
+Copy the profile contents into `~/.claude/CLAUDE.md` (all projects) or a repository's `CLAUDE.md`.
 
 ## Quick Test
 
