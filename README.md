@@ -40,4 +40,4 @@ By stripping away walls of text, introductory filler, and hedging—while treati
 
 ## License
 
-[MIT](./LICENSE) © 2026 Velika sestra j.d.o.o.
+[Proprietary — All Rights Reserved](./LICENSE) © 2026 Velika sestra j.d.o.o. Patent pending.
