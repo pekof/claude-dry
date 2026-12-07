@@ -12,12 +12,14 @@ Minimal, zero-noise system instructions for Anthropic Claude. Strips away sycoph
 
 - [`profiles/obsidian-sharp-en.md`](./profiles/obsidian-sharp-en.md) — English
 - [`profiles/obsidian-sharp-hr.md`](./profiles/obsidian-sharp-hr.md) — Hrvatski
+- [`profiles/obsidian-sharp-fr.md`](./profiles/obsidian-sharp-fr.md) — Français *(experimental)*
+- [`profiles/obsidian-sharp-de.md`](./profiles/obsidian-sharp-de.md) — Deutsch *(experimental)*
 
 ## Setup (3 steps)
 
 ### Option A: Dedicated Project (recommended)
 1. Open Claude → **Projects** → **New project**.
-2. Name it **Obsidian Sharp** and paste the contents of `obsidian-sharp-en.md` or `obsidian-sharp-hr.md` into **Project instructions**.
+2. Name it **Obsidian Sharp** and paste the contents of the profile in your language (e.g. `obsidian-sharp-en.md`) into **Project instructions**.
 3. Save and start chatting inside the project.
 
 ### Option B: Global (all chats)
