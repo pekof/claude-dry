@@ -8,6 +8,10 @@
 
 Minimal, vendor-agnostic, zero-noise system instructions for LLMs (formerly `gemini-dry` / `claude-dry`). Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
 
+## Why `terminator-dry`?
+
+In electronics and networking (coax, SCSI, RS-485, CAN bus), a *terminator* is the resistor at the end of a cable that matches impedance and absorbs signal reflections so echo and noise don't bounce back down the line. `terminator-dry` serves the same function: a passive operational layer at the end of the line that absorbs conversational noise, flattery, and filler from an LLM.
+
 ## Core Protocol: Obsidian Sharp (`v1.1`)
 
 - [`jezgra.md`](./jezgra.md) — Operativni protokol (Jezgra, Hrvatski)
