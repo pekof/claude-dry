@@ -1,34 +1,41 @@
-# Claude Dry
+# Terminator Dry
 
-*Claude, do not repeat yourself.*<br>
+*Do not repeat yourself.*<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*nemoj ponavljaš, čujem.*
 
 **Providing intelligence**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**to statistical transformers.**
 
+Minimal, vendor-agnostic, zero-noise system instructions for LLMs (formerly `gemini-dry` / `claude-dry`). Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
 
-Minimal, zero-noise system instructions for Anthropic Claude. Strips away sycophancy, conversational filler, unsolicited follow-up menus, and simulated emotions.
-## Default Profile: Obsidian Sharp (`v1.0`)
+## Core Protocol: Obsidian Sharp (`v1.1`)
 
+- [`jezgra.md`](./jezgra.md) — Operativni protokol (Jezgra, Hrvatski)
 - [`profiles/obsidian-sharp-en.md`](./profiles/obsidian-sharp-en.md) — English
 - [`profiles/obsidian-sharp-hr.md`](./profiles/obsidian-sharp-hr.md) — Hrvatski
 - [`profiles/obsidian-sharp-fr.md`](./profiles/obsidian-sharp-fr.md) — Français *(experimental)*
 - [`profiles/obsidian-sharp-de.md`](./profiles/obsidian-sharp-de.md) — Deutsch *(experimental)*
 
-## Setup (3 steps)
+## LLM Starter Files (`llms/`)
 
-### Option A: Dedicated Project (recommended)
-1. Open Claude → **Projects** → **New project**.
-2. Name it **Obsidian Sharp** and paste the contents of the profile in your language (e.g. `obsidian-sharp-en.md`) into **Project instructions**.
-3. Save and start chatting inside the project.
+Minimal per-tool entry points loading the base core protocol (`jezgra.md`) with a `TODO` section for tool-specific rules:
 
-### Option B: Global (all chats)
-1. Open Claude → **Settings** → **Profile** → **Personal preferences**.
-2. Paste the profile contents.
-3. Save and open a new chat.
+- [`llms/chatgpt.md`](./llms/chatgpt.md) — ChatGPT (OpenAI)
+- [`llms/gemini.md`](./llms/gemini.md) — Gemini (Google)
+- [`llms/claude.md`](./llms/claude.md) — Claude (Anthropic)
+- [`llms/copilot.md`](./llms/copilot.md) — Microsoft Copilot
+- [`llms/grok.md`](./llms/grok.md) — Grok (xAI)
+- [`llms/meta-ai.md`](./llms/meta-ai.md) — Meta AI (Llama)
+- [`llms/le-chat.md`](./llms/le-chat.md) — Le Chat (Mistral)
+- [`llms/deepseek.md`](./llms/deepseek.md) — DeepSeek
+- [`llms/perplexity.md`](./llms/perplexity.md) — Perplexity
+- [`llms/qwen.md`](./llms/qwen.md) — Qwen (Alibaba)
 
-### Option C: Claude Code
-Copy the profile contents into `~/.claude/CLAUDE.md` (all projects) or a repository's `CLAUDE.md`.
+## Setup
+
+1. Pick the base core (`jezgra.md` or `profiles/obsidian-sharp-<lang>.md`).
+2. Paste it into your LLM's system/custom instructions, project instructions, or local agent config (`CLAUDE.md`, `GEMINI.md`, `AGENTS.md`).
+3. Start a new chat — the first response should begin with `StarDate-YYYY-MM-DD`.
 
 ## Quick Test
 
@@ -45,4 +52,4 @@ By stripping away walls of text, introductory filler, and hedging—while treati
 
 ## License
 
-[Proprietary — All Rights Reserved](./LICENSE) © 2026 Velika sestra j.d.o.o. Patent pending.
+[Proprietary — All Rights Reserved](./LICENSE) © 2026 Velika sestra j.d.o.o.
